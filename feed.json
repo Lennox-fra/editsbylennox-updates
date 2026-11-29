@@ -1,0 +1,22 @@
+{
+  "_readme": "EditsByLennox Hub update feed. To release an update: change a version number below and commit. Every installed hub sees it within a few hours.",
+  "hub": {
+    "version": "0.1.12",
+    "url": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
+    "urls": {
+      "gumroad": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
+      "exchange": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
+      "aescripts": "https://editsbylennox.gumroad.com/l/editsbylennox-hub"
+    }
+  },
+  "tools": {
+    "extend-to-next": {
+      "version": "0.1.1",
+      "url": "https://editsbylennox.gumroad.com/l/editsbylennox-hub"
+    },
+    "un-nest": {
+      "version": "0.1.5",
+      "url": "https://editsbylennox.gumroad.com/l/un-nest"
+    }
+  }
+}
