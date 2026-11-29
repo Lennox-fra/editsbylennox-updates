@@ -1,7 +1,7 @@
 {
   "_readme": "EditsByLennox Hub update feed. To release an update: upload the new signed .zxp to this repo, then change hub.version, hub.zxp.url and hub.zxp.sha256 below and commit. Every installed hub sees it next time it opens, or within 6 hours.",
   "hub": {
-    "version": "0.1.13",
+    "version": "0.1.12",
     "url": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
     "urls": {
       "gumroad": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
