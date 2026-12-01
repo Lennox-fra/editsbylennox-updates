@@ -1,7 +1,7 @@
 {
   "_readme": "EditsByLennox Hub update feed. To release an update: upload the new signed .zxp to this repo, then change hub.version, hub.zxp.url and hub.zxp.sha256 below and commit. Every installed hub sees it next time it opens, or within 6 hours.",
   "hub": {
-    "version": "0.1.12",
+    "version": "0.1.14",
     "url": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
     "urls": {
       "gumroad": "https://editsbylennox.gumroad.com/l/editsbylennox-hub",
@@ -9,8 +9,8 @@
       "aescripts": "https://editsbylennox.gumroad.com/l/editsbylennox-hub"
     },
     "zxp": {
-      "url": "https://raw.githubusercontent.com/Lennox-fra/editsbylennox-updates/main/EditsByLennox-Hub-0.1.12.zxp",
-      "sha256": "97b656b625e8dfab026ca26e4783e1af7ccba1596650f3954b89db71caec2495"
+      "url": "https://raw.githubusercontent.com/Lennox-fra/editsbylennox-updates/main/EditsByLennox-Hub-0.1.14.zxp",
+      "sha256": "9146af637658dfd2c07483bad74043ecc10c95cc7405d323ebbb5c6d2973c4ef"
     }
   },
   "tools": {
